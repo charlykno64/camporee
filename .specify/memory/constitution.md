@@ -1,6 +1,6 @@
 # Camporee Constitution
 
-**Estado**: Borrador para aprobación
+**Estado**: Ratificada
 **Producto**: Camporee
 **Plataforma inicial**: Android
 **Tecnología objetivo**: React Native
@@ -168,6 +168,15 @@ El MVP DEBE incluir:
 12. Denuncias e incidentes mediante un procedimiento sencillo.
 13. Solicitud de eliminación de cuentas y datos.
 
+Los logros declarados por el usuario DEBEN distinguirse claramente de los
+reconocidos por el club y de los formalmente verificados. NO DEBEN presentarse
+como equivalentes ni confundirse visualmente.
+
+La información de emergencia pertinente DEBE estar disponible únicamente para los
+miembros de la unidad y los responsables autorizados que la necesiten para
+proteger o atender al Conquistador. DEBE aplicarse el mínimo acceso necesario.
+Esto NO implica acceso general al expediente médico completo.
+
 Las actividades individuales y grupales asignadas por consejeros quedan para una
 versión posterior inmediata. NO forman parte del MVP.
 
@@ -181,6 +190,30 @@ Los clubes DEBEN tener responsables reconocidos y autorizados.
 Para el MVP, la verificación de directores y pastores DEBE realizarse manualmente
 por el administrador del proyecto, mediante un proceso inicial de presentación y
 consentimiento.
+
+El administrador del proyecto DEBE verificar y autorizar manualmente a los
+directores que podrán operar en Camporee. Únicamente un director previamente
+autorizado DEBE poder aprobar la membresía de un Conquistador en su club.
+
+La plataforma DEBE distinguir entre la autorización del director y la aprobación
+de la membresía del Conquistador. NO DEBE permitir que un usuario sin autoridad
+verificada apruebe membresías.
+
+El director autorizado es responsable de seguir el procedimiento de inscripción
+del club y de obtener previamente el consentimiento firmado del padre, madre o
+tutor legal del menor. La aprobación de membresía dentro de Camporee se realiza
+bajo la responsabilidad de ese director autorizado y presupone que se ha cumplido
+ese procedimiento manual de inscripción y consentimiento parental.
+
+El MVP NO DEBE incluir un flujo independiente de autorización parental dentro de
+Camporee. Este procedimiento corresponde al MVP mientras se mantenga la
+verificación manual. La posible automatización, o la incorporación de mecanismos
+adicionales de consentimiento, PODRÁ evaluarse en versiones futuras.
+
+La cuenta de usuario es independiente de su relación de membresía con un club.
+Un usuario PUEDE tener una cuenta sin pertenecer actualmente a ningún club.
+Cambiar de club NO DEBE provocar la pérdida del historial personal. Todo ello
+DEBE respetar los permisos y las reglas de privacidad.
 
 Los cargos DEBEN tener periodos de vigencia configurables y fechas de revisión.
 
@@ -210,6 +243,9 @@ El MVP DEBE incluir mecanismos básicos para proteger la autenticación, limitar
 intentos abusivos, recuperar cuentas de forma segura, suspender cuentas
 comprometidas o que representen un riesgo, recibir y gestionar denuncias, reportar
 suplantaciones y solicitar eliminación de datos.
+
+La solicitud de eliminación de cuenta y datos DEBE poder iniciarse desde la
+aplicación y mediante un canal oficial de contacto por correo electrónico.
 
 La administración de incidentes DEBE respetar la confidencialidad y DEBE permitir
 escalar casos graves fuera de la jerarquía directa del club cuando sea necesario.
@@ -276,4 +312,4 @@ que respeta estos principios, que distingue la información oficial de la no
 verificada, que protege a los menores y los datos médicos, y que no introduce
 complejidad técnica sin una necesidad identificada.
 
-**Version**: 0.1.0 | **Ratified**: TODO(RATIFICATION_DATE): borrador pendiente de aprobación | **Last Amended**: 2026-10-31
+**Version**: 1.0.0 | **Ratified**: 2026-11-07 | **Last Amended**: 2026-11-07
