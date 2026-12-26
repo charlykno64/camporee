@@ -116,7 +116,7 @@ Cada pantalla relevante tendrá un **Screen Design Contract (SDC)** que document
 
 Figma documenta la intención visual y los prototipos. Storybook, si supera el piloto de compatibilidad, permitirá explorar y probar componentes ejecutables. Son herramientas complementarias.
 
-Consulta [DESIGN_WORKFLOW.md](docs/design/DESIGN_WORKFLOW.md) y [DESIGN_SYSTEM.md](docs/design/DESIGN_SYSTEM.md).
+Consulta [DESIGN_WORKFLOW.md](docs/design/DESIGN_WORKFLOW.md) y [DESIGN_SYSTEM.md](docs/design/DESIGN_SYSTEM.md). El [archivo de trabajo de dirección visual en Figma](https://www.figma.com/design/Y8zOW13Hl42Nmdv30W3IHL) ya está creado; su identidad visual aún está por definir.
 
 ## Documentación del repositorio
 
