@@ -8,7 +8,7 @@ alwaysApply: true
 - Before product, UX, UI, or code changes, follow root `AGENTS.md` and the applicable Constitution, MVP scope, functional specification, and design documents.
 - Never treat a screenshot as a complete UI specification. UI implementation requires an approved SDC and its exact Figma reference; otherwise report the missing decision or document.
 - Do not invent product rules, business states, permissions, institutional content, or interactions. Propose alternatives and wait for approval when a decision is missing.
-- Follow `docs/design/DESIGN_WORKFLOW.md`, `docs/design/DESIGN_SYSTEM.md`, and the relevant SDC. Use the appropriate skill in `.agents/skills/` for authoring, implementation, or review.
+- Follow `docs/design/DESIGN_WORKFLOW.md`, `docs/design/DESIGN_SYSTEM.md`, and the relevant SDC. Use the appropriate skill in `.cursor/skills/` for authoring, implementation, or review.
 - Consider each applicable interaction and state: loading, empty, success, error, disabled, pending, unauthorized, offline/timeout, edge cases, and back/cancel behavior. Mark non-applicable states with a reason in the SDC.
 - Protect minors and sensitive information. Never expose minors' profiles to unknown people or facilitate locating them. A UI restriction is not a substitute for backend authorization.
 - A user account is not club membership; a membership request is not an approval. Never display unverified data or actions as official or completed.
