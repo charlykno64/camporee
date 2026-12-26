@@ -210,9 +210,21 @@ Los diseños aprobados deben identificarse de forma inequívoca y enlazarse desd
 
 ### 7.2 Figma MCP
 
-Se utilizará Figma MCP para proporcionar a los agentes contexto estructurado de los diseños y facilitar la relación diseño-código.
+Se utilizará el servidor MCP oficial de Figma para proporcionar a los agentes contexto estructurado de los diseños y facilitar la relación diseño-código. La opción preferida para Cursor es el servidor remoto oficial en `https://mcp.figma.com/mcp`, utilizando la integración/plugin oficial de Figma cuando esté disponible. No se requiere mantener abierta la aplicación de escritorio para el servidor remoto.
 
-El MCP es un medio de consulta e integración, no una autoridad de producto ni una garantía de fidelidad. Los agentes deben contrastar su implementación con el SDC y el diseño aprobado. Cualquier modificación generada en Figma por un agente requiere revisión humana antes de considerarse aprobada.
+La conexión requiere autenticación y permisos de Figma. Las capacidades de escritura en el lienzo dependen del plan, del acceso de edición y del cliente MCP compatible. Antes de depender de esas capacidades, verificar la disponibilidad real en la cuenta y el proyecto.
+
+Figma MCP puede leer estructura, componentes, variables y layout seleccionados y, en clientes/casos compatibles, crear o modificar contenido nativo de Figma. El MCP es un medio de consulta e integración, no una autoridad de producto ni una garantía de fidelidad. Los agentes deben contrastar su implementación con el SDC y el diseño aprobado. Cualquier modificación generada en Figma por un agente requiere revisión humana antes de considerarse aprobada.
+
+Para mejorar los resultados:
+- Usar componentes y variables en lugar de elementos duplicados y valores aislados.
+- Nombrar capas, frames y componentes según su propósito.
+- Usar Auto Layout y comprobar el comportamiento al cambiar el tamaño del frame.
+- Añadir anotaciones para explicar comportamiento, límites y estados que no se entienden visualmente.
+- Mantener enlaces al SDC y a la especificación funcional.
+- Evaluar Code Connect cuando existan componentes implementados que deban vincularse con componentes Figma.
+
+Figma ofrece Skills oficiales para acompañar su MCP. Se probarán junto con el flujo de Cursor antes de crear instrucciones duplicadas en habilidades propias.
 
 ### 7.3 Figma y Storybook
 
@@ -245,16 +257,16 @@ Si faltan datos, debe formular una pregunta concreta, proponer opciones claramen
 
 ### 8.1 Agent Skills
 
-Se priorizará el formato abierto Agent Skills (`SKILL.md`) para instrucciones especializadas portables entre agentes compatibles.
+Se utilizará el formato abierto Agent Skills (`SKILL.md`) para procedimientos especializados y reutilizables entre agentes compatibles. Las habilidades del repositorio se guardarán en `.agents/skills/<skill-name>/SKILL.md`, estructura compartida por herramientas compatibles y reconocida por Cursor.
 
-Habilidades candidatas iniciales:
-- `camporee-ui-design`: interpretar y mantener el sistema de diseño.
-- `camporee-screen-implementation`: implementar un SDC aprobado.
-- `camporee-interaction-design`: cubrir interacciones y microinteracciones.
-- `camporee-ui-review`: revisar fidelidad, accesibilidad y consistencia.
-- `camporee-mobile-testing`: preparar y ejecutar pruebas de recorridos móviles.
+Las habilidades utilizan descubrimiento progresivo: el agente identifica nombre y descripción y carga el procedimiento completo cuando la tarea coincide. Por ello, `AGENTS.md` debe mantenerse como guía general breve, mientras que los flujos detallados viven en Skills.
 
-Son propuestas de organización. Se crearán cuando el proceso y los patrones estén suficientemente definidos. Las habilidades no sustituyen a los documentos de producto ni confieren autoridad para cambiar decisiones.
+Habilidades iniciales creadas:
+- `camporee-sdc-authoring`: crear y revisar un SDC a partir de decisiones aprobadas.
+- `camporee-ui-implementation`: implementar un SDC aprobado sin inventar comportamiento.
+- `camporee-ui-review`: revisar implementación frente a diseño, estados, accesibilidad, privacidad y evidencias.
+
+Figma también ofrece Skills oficiales para sus propios flujos MCP. Se evaluarán antes de duplicar sus procedimientos. Las habilidades no sustituyen a los documentos de producto ni confieren autoridad para cambiar decisiones.
 
 ## 9. Implementación por agentes
 
@@ -295,7 +307,11 @@ Playwright y Maestro pueden coexistir: cubren superficies diferentes. La elecci�
 
 ### 10.3 Storybook
 
-Se probará cuando exista una biblioteca de componentes real y se haya verificado su compatibilidad con el stack móvil. Se evaluará su catálogo, variantes, estados, interacción y colaboración con Figma.
+Se probará cuando exista una biblioteca de componentes real. Storybook dispone de dos vías para React Native:
+- **On-device:** se ejecuta dentro de la aplicación React Native o en simulador/dispositivo; ofrece mayor fidelidad nativa, aunque su conjunto de funciones es más limitado.
+- **React Native Web:** presenta los componentes en un navegador usando React Native Web; ofrece una experiencia web más completa, pero puede diferir de la plataforma nativa y no todos los módulos nativos se comportan igual.
+
+El piloto debe determinar qué opción (o combinación) sirve a los componentes reales de Camporee. Se evaluará el catálogo, variantes, estados, interacción, pruebas y colaboración con Figma. Storybook no sustituye Figma: muestra y permite probar componentes ejecutables, mientras Figma documenta la intención visual y el prototipo.
 
 ### 10.4 Revisión visual y accesibilidad
 
@@ -348,8 +364,10 @@ El número de estrellas, descargas o menciones de una herramienta puede ser una 
 | Conexión diseño-agente | Figma MCP | Acordado para probar |
 | Contrato por pantalla | Screen Design Contract (SDC) | Acordado |
 | Nivel de detalle | Cubrir estados, interacciones, microinteracciones, accesibilidad, responsive, privacidad y validación; justificar no aplicables | Acordado |
-| Instrucciones persistentes | AGENTS.md | Acordado como artefacto a preparar |
-| Habilidades | Agent Skills en formato abierto | Acordado como enfoque |
+| Instrucciones persistentes | AGENTS.md en raíz | Creado |
+| Habilidades | Agent Skills en formato abierto, en .agents/skills | Creado: SDC authoring, UI implementation y UI review |
+| Contrato y plantillas | SDC_TEMPLATE.md e inventario inicial de CAMP-01 | Creados |
+| Sistema de diseño | DESIGN_SYSTEM.md | Fundamentos creados; identidad visual y tokens pendientes |
 | Implementación | Grok desde Cursor, revisable durante el proyecto | Acordado como flujo actual |
 | Pruebas web | Playwright | Preferido |
 | Pruebas móviles | Evaluar Maestro mediante piloto | Pendiente de prueba |
