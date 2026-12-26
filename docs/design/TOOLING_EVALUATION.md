@@ -38,6 +38,8 @@ No elegiremos una herramienta únicamente por sus estrellas. La evaluación debe
 
 Figma es una plataforma propietaria, no una dependencia open source. Se elige por su ecosistema de diseño colaborativo, bibliotecas, prototipado y la integración MCP oficial.
 
+Documentación: https://developers.figma.com/docs/figma-mcp-server/
+
 Configuración preferida:
 - Utilizar el plugin oficial de Figma en Cursor/Grok Build cuando esté disponible.
 - Usar el servidor remoto oficial `https://mcp.figma.com/mcp`.
@@ -70,7 +72,8 @@ Decisión:
 ### 2.4 Storybook
 
 Repositorio principal: https://github.com/storybookjs/storybook  
-Storybook para React Native: https://github.com/storybookjs/react-native
+Storybook para React Native: https://github.com/storybookjs/react-native  
+Documentación de opciones React Native: https://storybook.js.org/docs/get-started/frameworks/react-native-web-vite
 
 Storybook es open source bajo MIT y permite desarrollar, documentar y probar componentes en aislamiento. Para React Native existen dos opciones con compromisos distintos:
 
@@ -85,7 +88,8 @@ Decisión:
 ### 2.5 Agent Skills
 
 Especificación: https://agentskills.io/specification  
-Descripción: https://agentskills.io/home
+Descripción: https://agentskills.io/home  
+Guía de Skills para Cursor/Grok Build: https://docs.grok.com/build/agents-window/help/customization/skills
 
 Se utilizará el formato abierto `SKILL.md`, que permite empaquetar instrucciones, recursos y scripts opcionales en una habilidad reutilizable. La estructura y ruta de descubrimiento dependen del cliente.
 
