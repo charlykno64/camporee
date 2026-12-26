@@ -76,7 +76,7 @@ Se diseña por recorridos y capacidades coherentes, no se crea una especificaci�
 
 Cada pantalla o estado de pantalla relevante tendrá un **Screen Design Contract (SDC)**. El contrato es el acuerdo entre diseño/producto e implementación sobre qué debe mostrar y cómo debe comportarse esa parte de la experiencia.
 
-La plantilla oficial inicial está en `docs/design/SDC_TEMPLATE.md`. El inventario inicial de Área 01 está en `docs/design/CAMP-01_SCREEN_INVENTORY.md`. Ambos son artefactos de trabajo provisionales y evolucionarán durante el diseño. Los fundamentos compartidos están en `docs/design/DESIGN_SYSTEM.md`; sus valores visuales definitivos se aprobarán en Figma.
+La plantilla oficial inicial está en `docs/design/SDC_TEMPLATE.md`. El inventario inicial de Área 01 está en `docs/design/CAMP-01_SCREEN_INVENTORY.md`. Ambos son artefactos de trabajo provisionales y evolucionarán durante el diseño. Los fundamentos compartidos están en `docs/design/DESIGN_SYSTEM.md`; sus valores visuales definitivos se aprobarán en Figma. La evidencia y el estado de pilotos de herramientas se registran en `docs/design/TOOLING_EVALUATION.md`.
 
 El contrato tendrá identificador estable, por ejemplo `SDC-001`, nombre, versión y estado: borrador, en revisión, aprobado, implementado, validado o sustituido.
 
@@ -377,7 +377,8 @@ El número de estrellas, descargas o menciones de una herramienta puede ser una 
 | Pruebas móviles | Evaluar Maestro mediante piloto | Pendiente de prueba |
 | Catálogo ejecutable | Evaluar Storybook al existir componentes reales y comprobar compatibilidad | Pendiente de prueba |
 | Comparación visual | Capturas y revisión frente a Figma; automatizar donde sea viable | Acordado como práctica |
-| Sistema de diseño | DESIGN_SYSTEM.md | Fundamentos y reglas registrados; visual identity/tokens pendientes |
+| Sistema de diseño | DESIGN_SYSTEM.md | Fundamentos y reglas registrados; identidad visual/tokens pendientes |
+| Evaluación de herramientas | TOOLING_EVALUATION.md | Creada; pilotos Figma MCP, Maestro y Storybook pendientes |
 | Plantilla SDC | SDC_TEMPLATE.md | Creada |
 | Inventario de pantallas | CAMP-01_SCREEN_INVENTORY.md | Inicial y provisional |
 | Autoridad de diseño | Producto/diseño aprueba; agente implementa sin inventar decisiones | Acordado |
