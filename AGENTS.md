@@ -1,6 +1,6 @@
 # Camporee — Agent Instructions
 
-Estas instrucciones aplican a los agentes de IA que trabajen en este repositorio. Son un punto de entrada y no sustituyen los documentos de producto.
+Estas instrucciones aplican a los agentes de IA que trabajen en este repositorio. Son un punto de entrada y no sustituyen los documentos de producto. En Cursor/Grok Build también se aplica `.cursor/rules/camporee-ui.mdc` como regla breve Always Apply.
 
 ## 1. Leer antes de actuar
 
