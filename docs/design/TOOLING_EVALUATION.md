@@ -40,6 +40,17 @@ Figma es una plataforma propietaria, no una dependencia open source. Se elige po
 
 Documentación: https://developers.figma.com/docs/figma-mcp-server/
 
+Estado de la conexión Camporee (2026-12-26):
+- Autenticación MCP confirmada.
+- La cuenta informa un plan Starter y una seat Full en el equipo personal.
+- Se creó el archivo [Camporee — Dirección visual y sistema de diseño](https://www.figma.com/design/Y8zOW13Hl42Nmdv30W3IHL).
+- La creación del archivo no demuestra que las operaciones de lectura o escritura de canvas estén disponibles bajo el plan actual.
+
+Límites a tener presentes:
+- La documentación actual indica que escribir frames, componentes, variables y Auto Layout mediante MCP requiere plan Professional, Education, Organization o Enterprise y permiso de edición. Starter no aparece entre los planes compatibles con Write to canvas.
+- La lectura MCP depende del plan y tipo de seat. La tabla oficial muestra hasta 20 llamadas mensuales para seats View/Collab en Starter; no lista una cuota para Full en Starter. Como la cuenta reporta una combinación Starter + Full, debemos probar lectura real sobre un frame antes de darla por garantizada.
+- No se ha consumido Figma AI credit en esta configuración inicial.
+
 Configuración preferida:
 - Utilizar el plugin oficial de Figma en Cursor/Grok Build cuando esté disponible.
 - Usar el servidor remoto oficial `https://mcp.figma.com/mcp`.
@@ -106,8 +117,11 @@ Si se incorpora otro agente, verificar su ruta de skills y compatibilidad antes 
 ## 3. Pilotos requeridos
 
 ### Figma MCP
-- [ ] Añadir el plugin/servidor oficial en Cursor/Grok Build.
-- [ ] Autenticar y comprobar lectura de un archivo de prueba.
+- [x] Añadir el plugin/servidor oficial en Cursor/Grok Build.
+- [x] Autenticar la cuenta.
+- [x] Crear el archivo de trabajo de dirección visual.
+- [ ] Comprobar lectura de un frame real.
+- [ ] Confirmar si el plan permite escritura MCP en canvas; según la documentación actual, requiere plan Professional o superior.
 - [ ] Verificar lectura de componentes, variables, Auto Layout y anotaciones.
 - [ ] Comprobar si el plan/permisos permiten escritura en lienzo; no es requisito para la primera fase.
 - [ ] Confirmar que los agentes consultan el frame correcto y no solo capturas.
