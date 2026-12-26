@@ -261,11 +261,11 @@ Si faltan datos, debe formular una pregunta concreta, proponer opciones claramen
 
 ### 8.1 Agent Skills
 
-Se utilizará el formato abierto Agent Skills (`SKILL.md`) para procedimientos especializados y reutilizables entre agentes compatibles. Las habilidades del repositorio se guardarán en `.agents/skills/<skill-name>/SKILL.md`, estructura compartida por herramientas compatibles y reconocida por Cursor.
+Se utilizará el formato abierto Agent Skills (`SKILL.md`) para procedimientos especializados y reutilizables entre agentes compatibles. Las habilidades del repositorio se guardarán en `.cursor/skills/<skill-name>/SKILL.md`, estructura compartida por herramientas compatibles y reconocida por Cursor.
 
 Las habilidades utilizan descubrimiento progresivo: el agente identifica nombre y descripción y carga el procedimiento completo cuando la tarea coincide. Por ello, `AGENTS.md` debe mantenerse como guía general breve, mientras que los flujos detallados viven en Skills.
 
-Habilidades iniciales creadas en `.agents/skills/`:
+Habilidades iniciales creadas en `.cursor/skills/`:
 - `camporee-sdc-authoring`: crear y revisar un SDC a partir de decisiones aprobadas.
 - `camporee-ui-implementation`: implementar un SDC aprobado sin inventar comportamiento.
 - `camporee-ui-review`: revisar implementación frente a diseño, estados, accesibilidad, privacidad y evidencias.
