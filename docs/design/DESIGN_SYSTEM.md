@@ -10,6 +10,9 @@
 
 ## 1. Propósito
 
+**Archivo de trabajo en Figma:** [Camporee — Dirección visual y sistema de diseño](https://www.figma.com/design/Y8zOW13Hl42Nmdv30W3IHL)  
+El archivo se creó como espacio de trabajo inicial; todavía no contiene una dirección visual aprobada.
+
 Este documento establecerá los fundamentos visuales y los componentes reutilizables de Camporee. Es la fuente de referencia para mantener una interfaz coherente entre áreas, pantallas y agentes implementadores.
 
 La versión inicial fija la estructura de trabajo y las reglas de consistencia. **No establece todavía una paleta, tipografía, iconografía ni estilo visual definitivos.** Esas decisiones se diseñarán y aprobarán en Figma durante la fase de dirección visual.
