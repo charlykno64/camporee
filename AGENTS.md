@@ -11,7 +11,9 @@ Antes de cualquier tarea que afecte producto, UX, UI o código, consulta los doc
 3. Especificación funcional aprobada del área afectada (por ejemplo, CAMP-01 cuando esté aprobada).
 4. `docs/design/DESIGN_WORKFLOW.md` — proceso obligatorio de diseño, implementación y validación UI.
 5. SDC aprobado de cada pantalla afectada.
-6. Referencia exacta de Figma y sistema de diseño vigente.
+6. `docs/design/DESIGN_SYSTEM.md` y `docs/design/CAMP-01_SCREEN_INVENTORY.md` cuando correspondan.
+7. Referencia exacta de Figma y sistema de diseño vigente.
+8. Skill aplicable en `.agents/skills/`: `camporee-sdc-authoring`, `camporee-ui-implementation` o `camporee-ui-review`.
 
 No asumas que el contenido de conversaciones, prompts o comentarios informales es una decisión versionada.
 
@@ -28,6 +30,7 @@ No conviertas una hipótesis, propuesta o decisión pendiente en requisito. No c
 ## 3. Reglas para trabajos de UI
 
 Antes de implementar una pantalla:
+- Activa y sigue `.agents/skills/camporee-ui-implementation/SKILL.md`.
 - Verifica que exista un SDC aprobado y una referencia Figma identificable.
 - Revisa el inventario de pantallas y las dependencias relevantes.
 - Utiliza tokens, componentes y patrones existentes.
@@ -35,6 +38,8 @@ Antes de implementar una pantalla:
 - Considera accesibilidad, adaptación, privacidad, seguridad, carga, vacío y error.
 - No inventes textos institucionales, datos, estados de negocio, permisos ni comportamiento.
 - No agregues componentes, patrones o animaciones sin justificar su necesidad.
+
+Para crear o revisar un SDC, utiliza `.agents/skills/camporee-sdc-authoring/SKILL.md`. Para revisar UI implementada, utiliza `.agents/skills/camporee-ui-review/SKILL.md`.
 
 Si faltan decisiones o documentos, no rellenes los vacíos con suposiciones. Expón el bloqueo y solicita una decisión concreta. Puedes presentar alternativas rotuladas como propuestas.
 
