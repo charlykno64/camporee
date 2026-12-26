@@ -236,7 +236,9 @@ Storybook se evaluará cuando exista una biblioteca real de componentes que just
 
 ## 8. Instrucciones persistentes para agentes
 
-El repositorio tendrá un `AGENTS.md` en la raíz como punto de entrada de instrucciones compartidas. Ya existe y enlaza las reglas generales con este proceso, el sistema de diseño y las Skills del proyecto. Debe indicar a los agentes que consulten, según la tarea:
+El repositorio tendrá un `AGENTS.md` en la raíz como punto de entrada de instrucciones compartidas. Ya existe y enlaza las reglas generales con este proceso, el sistema de diseño y las Skills del proyecto.
+
+Además, `.cursor/rules/camporee-ui.mdc` aplica guardrails cortos de UI y producto en cada sesión del agente (Always Apply). La regla es intencionalmente breve; los procedimientos paso a paso permanecen en Agent Skills. Debe indicar a los agentes que consulten, según la tarea:
 
 - Constitución.
 - `docs/product/mvp_scope.md`.
@@ -366,7 +368,7 @@ El número de estrellas, descargas o menciones de una herramienta puede ser una 
 | Conexión diseño-agente | Figma MCP | Acordado para probar |
 | Contrato por pantalla | Screen Design Contract (SDC) | Acordado |
 | Nivel de detalle | Cubrir estados, interacciones, microinteracciones, accesibilidad, responsive, privacidad y validación; justificar no aplicables | Acordado |
-| Instrucciones persistentes | AGENTS.md en raíz | Creado |
+| Instrucciones persistentes | AGENTS.md en raíz + .cursor/rules/camporee-ui.mdc (Always Apply) | Creados |
 | Habilidades | Agent Skills en formato abierto, en .agents/skills | Creado: SDC authoring, UI implementation y UI review |
 | Contrato y plantillas | SDC_TEMPLATE.md e inventario inicial de CAMP-01 | Creados |
 | Sistema de diseño | DESIGN_SYSTEM.md | Fundamentos creados; identidad visual y tokens pendientes |
