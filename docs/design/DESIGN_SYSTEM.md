@@ -1,8 +1,8 @@
 # Camporee — Sistema de diseño
 
 **Documento:** Design System  
-**Versión:** 0.3.0  
-**Estado:** Dirección visual conceptual aprobada; paleta, tipografía y tokens concretos pendientes  
+**Versión:** 0.4.0  
+**Estado:** Dirección visual conceptual aprobada; composición inicial en exploración; paleta, tipografía y tokens concretos pendientes  
 **Ámbito:** Todas las áreas de Camporee  
 **Proceso rector:** `docs/design/DESIGN_WORKFLOW.md`
 
@@ -84,6 +84,19 @@ Evitar:
 - Exceso de medallas, puntos, trofeos o recompensas como recurso central.
 - Una interfaz fría, burocrática o excesivamente institucional.
 - Recursos religiosos genéricos que no construyan una identidad propia.
+
+### 3.5 Registro de exploración inicial de composición
+
+En la primera exploración de pantallas se observaron estas preferencias:
+
+- La composición de bienvenida con fotografía de un grupo de Conquistadores, mensaje principal claro, llamada a la acción y superficies claras fue la favorita inicial.
+- La luz cálida del amanecer en el fondo gustó como recurso atmosférico, pero no es un requisito de identidad ni debe imponerse en todas las pantallas.
+- Una segunda composición con una superficie azul demasiado dominante se percibió como excesiva. Mantener áreas claras y reservar el azul para crear jerarquía, energía y énfasis.
+- Se generó una comparación exploratoria entre una bienvenida inspiradora (Alternativa A) y una pantalla de inicio con más accesos (Alternativa B). La posibilidad de utilizar A como bienvenida y B como inicio posterior al acceso es una hipótesis para evaluar, no una decisión funcional ni una aprobación de pantallas.
+
+**Estado al cierre de la sesión:** dirección conceptual y jerarquía cromática aprobadas; composición final todavía en exploración. No se ha aprobado ningún SDC ni se han añadido funcionalidades al MVP.
+
+**Continuación pendiente:** revisar la comparación A/B, decidir qué composición servirá como base para la primera experiencia y contrastarla con los recorridos y límites de `docs/product/mvp_scope.md` antes de crear el SDC.
 
 ## 4. Fundamentos visuales pendientes
 
