@@ -1,8 +1,8 @@
 # Camporee — Sistema de diseño
 
 **Documento:** Design System  
-**Versión:** 0.1.0  
-**Estado:** Fundamentos y reglas aprobados; identidad visual y tokens pendientes de definición  
+**Versión:** 0.2.0  
+**Estado:** Dirección visual conceptual aprobada; paleta, tipografía y tokens concretos pendientes  
 **Ámbito:** Todas las áreas de Camporee  
 **Proceso rector:** `docs/design/DESIGN_WORKFLOW.md`
 
@@ -11,11 +11,11 @@
 ## 1. Propósito
 
 **Archivo de trabajo en Figma:** [Camporee — Dirección visual y sistema de diseño](https://www.figma.com/design/Y8zOW13Hl42Nmdv30W3IHL)  
-El archivo se creó como espacio de trabajo inicial; todavía no contiene una dirección visual aprobada.
+El archivo se creó como espacio de trabajo inicial; todavía no contiene los diseños finales.
 
-Este documento establecerá los fundamentos visuales y los componentes reutilizables de Camporee. Es la fuente de referencia para mantener una interfaz coherente entre áreas, pantallas y agentes implementadores.
+Este documento establece los fundamentos visuales y los componentes reutilizables de Camporee. Es la fuente de referencia para mantener una interfaz coherente entre áreas, pantallas y agentes implementadores.
 
-La versión inicial fija la estructura de trabajo y las reglas de consistencia. **No establece todavía una paleta, tipografía, iconografía ni estilo visual definitivos.** Esas decisiones se diseñarán y aprobarán en Figma durante la fase de dirección visual.
+La versión actual fija una dirección visual conceptual. No establece todavía códigos de color, tipografía, iconografía ni tokens definitivos; esos detalles se explorarán y validarán en Figma.
 
 ## 2. Principios del sistema
 
@@ -28,14 +28,69 @@ La versión inicial fija la estructura de trabajo y las reglas de consistencia. 
 7. Seguridad: los estilos y patrones de UI no deben comunicar permisos o estados que el sistema no haya confirmado.
 8. Movimiento intencional: animaciones solo cuando informen, orienten o ayuden a comprender una transición.
 
-## 3. Fundamentos visuales pendientes
+## 3. Dirección visual aprobada
+
+### 3.1 Concepto rector
+
+**Comunidad que inspira a crecer.**
+
+Camporee debe sentirse como un espacio al que los Conquistadores quieran entrar y en el que padres, tutores y directores puedan confiar. La identidad debe unir atractivo emocional y madurez visual, sin crear dos lenguajes distintos para jóvenes y adultos.
+
+La composición de personalidad aprobada es:
+
+- **Comunidad y pertenencia (C):** dimensión humana y social dominante. Amistad, acompañamiento, identidad compartida y vínculos.
+- **Crecimiento y propósito (B):** dimensión emocional y aspiracional. Esperanza, progreso, propósito y horizonte.
+- **Exploración (A):** acento visual secundario. Rutas, mapas, descubrimiento y aventura, utilizados con moderación.
+
+### 3.2 Criterio de doble percepción
+
+La misma identidad debe responder a dos expectativas:
+
+- **Conquistador de 12 años:** debe percibir Camporee como emocionante, cercana, atractiva y un lugar donde descubrir cosas, ver su progreso y sentirse parte de una comunidad.
+- **Director de 45 años:** debe percibir una herramienta seria, confiable, clara, segura y bien construida.
+
+No se deben resolver estas expectativas mediante dos identidades visuales separadas. La emoción debe venir de la narrativa visual, la fotografía, los acentos y la composición; la confianza, de la consistencia, la legibilidad, la jerarquía y la calidad de interacción.
+
+### 3.3 Dirección cromática
+
+**Azul como color principal de identidad.**
+
+La elección responde tanto a criterios de producto como a su conexión simbólica con la identidad visual del Ministerio Juvenil Adventista: el azul aparece en elementos representativos de Conquistadores, Aventureros y Guías Mayores, incluida la espada del emblema de Conquistadores y elementos de sus banderas.
+
+Criterios para desarrollar la paleta:
+
+- El azul debe ser el ancla reconocible de Camporee y comunicar confianza, estabilidad y continuidad con el movimiento juvenil.
+- Explorar tonos cálidos —por ejemplo, ámbar o dorado suave— como acentos de esperanza, energía y crecimiento.
+- Utilizar fondos claros y neutros cálidos cuando ayuden a aportar cercanía y legibilidad.
+- Los tonos complementarios deben evitar que la interfaz se vuelva fría, corporativa o excesivamente institucional.
+- La paleta debe ser inclusiva y no apoyarse en códigos de género estereotipados.
+
+La elección de azul es una **dirección cromática aprobada**, no una paleta final. Los tonos, proporciones, roles semánticos, contraste y estados deberán probarse antes de convertirse en tokens.
+
+### 3.4 Recursos visuales y límites
+
+Recursos que vale la pena explorar:
+- Fotografía humana, natural y auténtica que represente comunidad y acompañamiento.
+- Luz, amaneceres y horizontes como metáforas discretas de esperanza y crecimiento.
+- Líneas topográficas, rutas y referencias de exploración como acentos gráficos.
+- Composiciones dinámicas y optimistas, equilibradas con una estructura de interfaz clara.
+
+Evitar:
+- Estética militar, camuflaje o códigos visuales que hagan parecer Camporee una aplicación militar.
+- Una apariencia excesivamente infantil o caricaturesca.
+- Una estética estereotípicamente femenina o masculina.
+- Exceso de medallas, puntos, trofeos o recompensas como recurso central.
+- Una interfaz fría, burocrática o excesivamente institucional.
+- Recursos religiosos genéricos que no construyan una identidad propia.
+
+## 4. Fundamentos visuales pendientes
 
 Los siguientes elementos se definirán mediante exploración y aprobación en Figma. Ningún agente debe inventarlos ni fijarlos por conveniencia.
 
 | Fundamento | Qué debemos decidir | Estado |
 |---|---|---|
-| Identidad visual | Personalidad, referencias y principios visuales | Pendiente |
-| Color | Paleta semántica y modos de color si aplican | Pendiente |
+| Identidad visual | Personalidad, referencias y principios visuales | Dirección conceptual aprobada |
+| Color | Paleta semántica, tonos, proporciones y modos si aplican | Azul principal aprobado; paleta pendiente |
 | Tipografía | Familias, escala, pesos y alturas de línea | Pendiente |
 | Espaciado | Escala y reglas de composición | Pendiente |
 | Forma | Radios, bordes, elevación y superficies | Pendiente |
@@ -44,7 +99,7 @@ Los siguientes elementos se definirán mediante exploración y aprobación en Fi
 | Movimiento | Principios, duraciones y curvas | Pendiente |
 | Componentes | Catálogo, variantes, estados y composición | Pendiente |
 
-## 4. Tokens
+## 5. Tokens
 
 Los valores visuales deberán definirse como variables/tokens en Figma y reflejarse en el código mediante una correspondencia estable.
 
@@ -66,7 +121,7 @@ Reglas:
 - Nombrar tokens por función y significado, no solo por su valor visual.
 - Documentar modos y temas solo cuando exista una necesidad aprobada.
 
-## 5. Componentes
+## 6. Componentes
 
 El catálogo crecerá desde necesidades reales de los recorridos, no por anticipación especulativa.
 
@@ -93,7 +148,7 @@ Cada componente deberá documentar:
 - Ejemplos y usos no recomendados.
 - Correspondencia Figma ↔ código una vez implementado.
 
-## 6. Estados de componentes
+## 7. Estados de componentes
 
 Los estados habituales a contemplar, cuando correspondan:
 
@@ -110,7 +165,7 @@ Los estados habituales a contemplar, cuando correspondan:
 
 Los estados de negocio (por ejemplo, una solicitud pendiente o una membresía aprobada) no se deben confundir con estados de interacción del componente. Deben modelarse y comunicarse por separado.
 
-## 7. Accesibilidad y contenido
+## 8. Accesibilidad y contenido
 
 - El color nunca será el único medio para transmitir información.
 - Todos los elementos interactivos requieren nombre accesible y rol apropiado.
@@ -123,7 +178,7 @@ Los estados de negocio (por ejemplo, una solicitud pendiente o una membresía ap
 - Evitar lenguaje culpabilizador, ambiguo o excluyente.
 - No representar una acción como exitosa hasta confirmación.
 
-## 8. Figma y código
+## 9. Figma y código
 
 Figma será la fuente de referencia para la intención visual: variables, componentes, variantes, auto layout, prototipos y anotaciones.
 
@@ -137,7 +192,7 @@ Figma MCP transmite contexto estructurado al agente; no convierte por sí solo u
 
 La biblioteca Figma representa la intención de diseño. Storybook, si se adopta, representa los componentes ejecutables y sus estados. La correspondencia entre ambos se debe mantener explícita.
 
-## 9. Storybook
+## 10. Storybook
 
 Storybook se evaluará en un piloto cuando exista un conjunto inicial de componentes reutilizables.
 
@@ -147,7 +202,7 @@ La evaluación considerará dos alternativas para React Native:
 
 No se asumirá que una opción reproduce fielmente a la otra. Se seleccionará según los componentes reales, compatibilidad y necesidades del equipo. La adopción no es requisito para aprobar el primer diseño.
 
-## 10. Gobernanza
+## 11. Gobernanza
 
 - El equipo de producto/diseño aprueba identidad, tokens, componentes y patrones.
 - Los agentes pueden proponer mejoras, pero no convertirlas en estándar sin revisión.
@@ -158,5 +213,5 @@ No se asumirá que una opción reproduce fielmente a la otra. Se seleccionará s
 
 ---
 
-**Próxima fase:** dirección visual inicial y definición de fundamentos visuales en Figma.  
-**No definido todavía:** paleta, tipografía, estilo gráfico, tokens concretos y biblioteca de componentes aprobada.
+**Próxima fase:** exploración de tonos y proporciones de la paleta azul, seguida de tipografía y lenguaje gráfico en Figma.  
+**No definido todavía:** códigos de color, roles semánticos finales, tipografía, estilo gráfico definitivo, tokens concretos y biblioteca de componentes aprobada.
