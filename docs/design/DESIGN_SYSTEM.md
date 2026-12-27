@@ -87,16 +87,17 @@ Evitar:
 
 ### 3.5 Registro de exploración inicial de composición
 
-En la primera exploración de pantallas se observaron estas preferencias:
+Se revisaron varias exploraciones de interfaz y se aprobaron estas decisiones de dirección:
 
-- La composición de bienvenida con fotografía de un grupo de Conquistadores, mensaje principal claro, llamada a la acción y superficies claras fue la favorita inicial.
-- La luz cálida del amanecer en el fondo gustó como recurso atmosférico, pero no es un requisito de identidad ni debe imponerse en todas las pantallas.
-- Una segunda composición con una superficie azul demasiado dominante se percibió como excesiva. Mantener áreas claras y reservar el azul para crear jerarquía, energía y énfasis.
-- Se generó una comparación exploratoria entre una bienvenida inspiradora (Alternativa A) y una pantalla de inicio con más accesos (Alternativa B). La posibilidad de utilizar A como bienvenida y B como inicio posterior al acceso es una hipótesis para evaluar, no una decisión funcional ni una aprobación de pantallas.
+- **Alternativa A — bienvenida:** será la referencia conceptual para la pantalla de bienvenida, antes del acceso. Sus rasgos preferidos son la composición limpia, fotografía de un grupo de Conquistadores, mensaje principal claro, llamada a la acción y superficies claras.
+- **Alternativa B — inicio autenticado:** será la referencia conceptual para la pantalla de inicio después del acceso. Debe ofrecer más accesos y contenido útil, manteniendo superficies claras y un uso equilibrado de los dos azules.
+- La luz cálida del amanecer gustó como recurso atmosférico para la bienvenida, pero no es un requisito de identidad ni debe imponerse en todas las pantallas.
+- Una composición con una superficie azul demasiado dominante se percibió como excesiva. Mantener áreas claras y reservar el azul para crear jerarquía, energía y énfasis.
+- La imagen generada para presentar la comparación A/B tuvo un problema de presentación y no constituye una referencia visual válida. No utilizarla como base de diseño ni como evidencia de aprobación.
 
-**Estado al cierre de la sesión:** dirección conceptual y jerarquía cromática aprobadas; composición final todavía en exploración. No se ha aprobado ningún SDC ni se han añadido funcionalidades al MVP.
+**Estado al cierre de la sesión:** se aprobó la asignación conceptual A para bienvenida y B para inicio autenticado. Esto no equivale a aprobar las pantallas finales, su contenido funcional, navegación o estados. No se ha aprobado ningún SDC ni se han añadido funcionalidades al MVP.
 
-**Continuación pendiente:** revisar la comparación A/B, decidir qué composición servirá como base para la primera experiencia y contrastarla con los recorridos y límites de `docs/product/mvp_scope.md` antes de crear el SDC.
+**Continuación pendiente:** diseñar y revisar por separado las pantallas A y B, contrastando sus contenidos y recorridos con `docs/product/mvp_scope.md` antes de crear los SDC correspondientes.
 
 ## 4. Fundamentos visuales pendientes
 
