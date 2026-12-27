@@ -1,7 +1,7 @@
 # Camporee — Sistema de diseño
 
 **Documento:** Design System  
-**Versión:** 0.2.0  
+**Versión:** 0.3.0  
 **Estado:** Dirección visual conceptual aprobada; paleta, tipografía y tokens concretos pendientes  
 **Ámbito:** Todas las áreas de Camporee  
 **Proceso rector:** `docs/design/DESIGN_WORKFLOW.md`
@@ -53,13 +53,15 @@ No se deben resolver estas expectativas mediante dos identidades visuales separa
 
 ### 3.3 Dirección cromática
 
-**Azul como color principal de identidad.**
+**Azul vivo como color principal de identidad y energía/acción; azul profundo como color complementario para aportar profundidad, contraste y estabilidad según las necesidades de cada pantalla.**
 
 La elección responde tanto a criterios de producto como a su conexión simbólica con la identidad visual del Ministerio Juvenil Adventista: el azul aparece en elementos representativos de Conquistadores, Aventureros y Guías Mayores, incluida la espada del emblema de Conquistadores y elementos de sus banderas.
 
 Criterios para desarrollar la paleta:
 
-- El azul debe ser el ancla reconocible de Camporee y comunicar confianza, estabilidad y continuidad con el movimiento juvenil.
+- El azul vivo será el ancla cromática protagonista y comunicará energía, acción, descubrimiento y progreso.
+- El azul profundo complementará al azul vivo cuando la composición necesite profundidad, contraste, estabilidad o una presencia más sobria.
+- La proporción y el uso de ambos tonos podrán variar según el propósito de la pantalla; no se asignará el azul profundo exclusivamente a fondos ni el azul vivo exclusivamente a botones.
 - Explorar tonos cálidos —por ejemplo, ámbar o dorado suave— como acentos de esperanza, energía y crecimiento.
 - Utilizar fondos claros y neutros cálidos cuando ayuden a aportar cercanía y legibilidad.
 - Los tonos complementarios deben evitar que la interfaz se vuelva fría, corporativa o excesivamente institucional.
@@ -90,7 +92,7 @@ Los siguientes elementos se definirán mediante exploración y aprobación en Fi
 | Fundamento | Qué debemos decidir | Estado |
 |---|---|---|
 | Identidad visual | Personalidad, referencias y principios visuales | Dirección conceptual aprobada |
-| Color | Paleta semántica, tonos, proporciones y modos si aplican | Azul principal aprobado; paleta pendiente |
+| Color | Paleta semántica, tonos, proporciones y modos si aplican | Azul vivo protagonista y azul profundo complementario aprobados; tonos y paleta pendientes |
 | Tipografía | Familias, escala, pesos y alturas de línea | Pendiente |
 | Espaciado | Escala y reglas de composición | Pendiente |
 | Forma | Radios, bordes, elevación y superficies | Pendiente |
